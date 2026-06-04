@@ -1,0 +1,6 @@
+name = "hos-decentralization-score"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "dist"
+
+[vars]
+# No secrets needed — all data is public
